@@ -3,7 +3,7 @@ This feature will keep same short url for all future build/ipa uploaded with sam
 When you've uploaded more than one app with "Keep same short url for all future build" option and open the short url in your iOS Device, you'll see two option is there
 
 ## 1. Install Application
-Install Application button will always install the latest build. (Demo URL - https://gpp.gl/jsr9JO) It's look like
+Install Application button will always install the latest build. (Demo URL - https://goo.gl/jsr9JO) It's look like
 
 ![](https://github.com/vineetchoudhary/AppBox-iOSAppsWirelessInstallation/blob/Screenshot/Screenshot/webpage1.png?raw=true)
 
