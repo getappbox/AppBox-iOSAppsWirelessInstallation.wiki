@@ -1,3 +1,6 @@
+**Note** - This guide not applied on any currently released version of Appbox. This is for internal testing only.
+
+
 ## AppBox Project setting plist
 This file should be in your project main directory. Name must be `appbox.plist`
 
@@ -56,6 +59,24 @@ All your private keys should be in a directory called `cert` in project main dir
 </array>
 </plist>
 ```
+
+## Project Directory Structure
+
+After full setup, your project directory will be look like this - 
+
+ProjectName (This is  your project main directory)
+|- ProjectName
+|- Project.xcodeproj
+|- Project.xcworkspace
+|- appbox.plist (Appbox project setting file)
+|- cert (Appbox project certificate directory)
+|   |- appbox.plist (Appbox certificate information file)
+|   |- Cetificates1.p12
+|   |- Cetificates2.p12
+|   |- Project-adhoc.mobileprovision
+|   |- Project-enterprice.mobileprovision
+|   |- Project-appstore.mobileprovision
+|- ProjectTests (If any)
 
 
 ## Other Resources
