@@ -64,6 +64,7 @@ All your private keys should be in a directory called `cert` in project main dir
 
 After full setup, your project directory will be look like this - 
 
+```
 ProjectName (This is  your project main directory)
 |- ProjectName
 |- Project.xcodeproj
@@ -77,7 +78,7 @@ ProjectName (This is  your project main directory)
 |   |- Project-enterprice.mobileprovision
 |   |- Project-appstore.mobileprovision
 |- ProjectTests (If any)
-
+```
 
 ## Other Resources
 **Start Jenkins**
