@@ -95,3 +95,6 @@ java -jar jenkins.war
 sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
 sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
 ```
+
+**Auto Restart Script**
+https://gist.github.com/vineetchoudhary/be33502543f4858dad61c6aca1f310a2
