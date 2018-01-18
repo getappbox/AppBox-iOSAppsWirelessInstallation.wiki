@@ -1,6 +1,3 @@
-**Note** - This guide not applied on any currently released version of Appbox. This is for internal testing only.
-
-
 ## AppBox Project setting plist
 This file should be in your project main directory. Name must be `appbox.plist`
 
@@ -59,6 +56,14 @@ All your private keys should be in a directory called `cert` in project main dir
 </array>
 </plist>
 ```
+
+## Build Script
+Add following script in Jenkins project Build configuration (`Jenkins -> Project -> Configure -> Build -> Add a Build Step -> Execute Shell`)
+```sh
+/Applications/AppBox.app/Contents/MacOS/AppBox build=$WORKSPACE
+```
+![](https://github.com/vineetchoudhary/AppBox-iOSAppsWirelessInstallation/blob/Screenshot/Screenshot/jenkins.png)
+
 
 ## Project Directory Structure
 
